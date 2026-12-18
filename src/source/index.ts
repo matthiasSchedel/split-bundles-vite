@@ -110,7 +110,7 @@ class SourceTracker {
   }
 }
 
-// Create the source tracker instance
+// Create the source tracker instance  test
 const sourceTracker = new SourceTracker();
 
 // Expose functionality to window test sa
